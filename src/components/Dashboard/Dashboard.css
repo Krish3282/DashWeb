@@ -1,0 +1,21 @@
+/* Dashboard.css */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+  gap: 30px;
+}
+
+@media (min-width: 1400px) {
+  .dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    align-items: start;
+  }
+}
+
+@media (min-width: 1800px) {
+  .dashboard {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

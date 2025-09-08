@@ -1,0 +1,60 @@
+.widget {
+  background: linear-gradient(135deg, #f6f9fc 0%, #eef1f5 100%);
+  border-radius: 12px;
+  padding: 20px;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border-left: 4px solid #4b6cb7;
+}
+
+.widget:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.widget.security {
+  border-left-color: #00b09b;
+}
+
+.widget.performance {
+  border-left-color: #ff7e5f;
+}
+
+.remove-widget-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #ff6b6b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.remove-widget-btn:hover {
+  background: #ff6b6b;
+  color: white;
+  transform: scale(1.1);
+}
+
+.widget-title {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: #2c3e50;
+  padding-right: 30px;
+  font-weight: 600;
+}
+
+.widget-content {
+  color: #5a6c7f;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
